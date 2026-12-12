@@ -90,6 +90,12 @@ background-size: cover; background-position: center center;}
 .intro .profile-img{ height: 200px; width: 200px; border-radius: 100px; margin: 0 auto;
 overflow: hidden; position: relative; top: -100px; margin-bottom: -70px;  }
 
+@media (max-width: 767px) {
+	.intro-section{ padding: 120px 0 35px; }
+	.intro-section > .container{ padding: 0 15px; }
+	.intro{ padding: 35px 20px; }
+}
+
 .intro .information > li{ display: block; margin: 5px 0; }
 
 .intro .social-icons > li > a{ height: 35px; line-height: 35px; width: 35px; border-radius: 20px;
@@ -420,3 +426,18 @@ h4 {
 }
 
 .font-company{ color: #607d8b; }
+
+@media (max-width: 767px) {
+	.hovereffect .overlay,
+	.hovereffect:hover .overlay{ background-color: rgba(15,18,23,.45); }
+
+	.hovereffect img,
+	.hovereffect:hover img{ filter: blur(2px); -webkit-filter: blur(2px); }
+
+	.hovereffect h2,
+	.hovereffect:hover h2{ transform: translateY(5px); background: rgba(0,0,0,.45); }
+
+	.hovereffect a.info,
+	.hovereffect:hover a.info{ opacity: 1; filter: alpha(opacity=100); transform: none; -webkit-transform: none;
+		border: 0; height: 80%; font-size: 13px; line-height: 1.4; }
+}
